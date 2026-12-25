@@ -1,5 +1,12 @@
 # rclone-tced-oot
 
+## Maintenance status
+
+This project is neither reviewed nor fully tested; use it at your own risk.
+For a (possibly better) alternative, check [NytePlus/TboxRclone](https://github.com/NytePlus/TboxRclone).
+
+## Introduction
+
 Out-of-tree custom rclone binary with the `tced` backend built in.
 
 ## Layout
